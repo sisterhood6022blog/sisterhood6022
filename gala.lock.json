@@ -11,27 +11,27 @@
   },
   "schemas": {
     "package": "@rathnasgala2/schemas",
-    "version": "3.12.0",
-    "integrity": "sha256:56cb658ebe0f841437dc072e0bbd77ff78912acb1fbaccad3f040871c16e66ac",
+    "version": "3.82.0",
+    "integrity": "sha256:8b668873947e60e40b9e77cab6d83b32909df12cfc50235aaacbf256d81da51e",
     "registry": "https://registry.npmjs.org/",
     "contractVersion": "3.0.0",
     "compatibleWith": "^3.0.0"
   },
   "template": {
     "package": "@rathnasgala2/template",
-    "version": "4.3.0",
-    "integrity": "sha256:fdbb817d0b6dcea21ad9bec76fa241a7b3e34a70c9fb4f41c686e619a902310f",
+    "version": "4.35.0",
+    "integrity": "sha256:0988a0e10fc54b7e8002c719d529bc838f97d3619becc20236fd6a8edd02b2c5",
     "registry": "https://registry.npmjs.org/",
-    "contractVersion": "4.0.0",
+    "contractVersion": "4.1.0",
     "compatibleWith": "^4.0.0",
     "templateModules": []
   },
   "theme": {
     "package": "@rathnasgala2/theme-default",
-    "version": "4.1.0",
-    "integrity": "sha256:f503eb5d69d515673d2bef43b6cd9cf768f2cee76747055be9c4931a8100ffdb",
+    "version": "4.2.1",
+    "integrity": "sha256:ea1f69574ca58ab201ccb2498536ebdaa7f09b5e98e6d8c064a0326e3ec71a22",
     "registry": "https://registry.npmjs.org/",
-    "contractVersion": "4.0.0",
+    "contractVersion": "4.1.0",
     "compatibleWith": "^4.0.0"
   },
   "publisher": [
@@ -61,8 +61,8 @@
     },
     {
       "package": "@rathnasgala2/adapter-github-pages",
-      "version": "0.1.1",
-      "integrity": "sha256:ab1deb308aa6712baa2461c4aacae613f666fe7054a74817a60f980f74edf554",
+      "version": "0.1.4",
+      "integrity": "sha256:5021c7efd4b3f6e40588e7ab7e7d5af6ad080efa03f14f53044112107a89bb15",
       "registry": "https://registry.npmjs.org/",
       "contractVersion": "2.0.0",
       "compatibleWith": "^2.0.0"
@@ -70,5 +70,5 @@
   ],
   "dependencies": [],
   "dependencyDag": [],
-  "lockDigest": "sha256:4cadf582b3591736e10e964d5c6cfb5cfea5a6d67352a86b246802c151a163e8"
+  "lockDigest": "sha256:98deebb6b9730bb233688bb3e086004cc30178e0ccfda3b5cd896a55f082d79d"
 }
