@@ -1,12 +1,16 @@
 {
   "schemaId": "urn:gala:schema:appearance:2.0.0",
   "schemaVersion": "2.0.0",
-  "theme": "@rathnasgala2/theme-default@^4.0.0",
+  "theme": "@rathnasgala2/theme-amaze@^4.0.0",
   "colorMode": { "allowed": ["light", "dark", "system"], "default": "system" },
   "headerComposition": "mark-and-name",
   "footerComposition": "profile",
   "typeScale": "standard",
   "fontAssetRefs": [],
-  "tokens": {},
+  "tokens": {
+    "accent": { "light": "#27272a", "dark": "#a1a1a4" },
+    "canvas": { "light": "#f7f7f8", "dark": "#111113" },
+    "text": { "light": "#18181b", "dark": "#ececef" }
+  },
   "extensions": {}
 }
